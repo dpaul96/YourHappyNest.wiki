@@ -1,1 +1,1 @@
-Welcome to the RentRight wiki!
+Welcome to the YourHappyNest wiki!
